@@ -1,9 +1,9 @@
 {
   "version": "1.1.11.5",
-  "published_at": "2026-12-19T19:30:00+08:00",
+  "published_at": "2026-12-19T19:35:00+08:00",
   "notes": "• 合并原版 v1.1.11：本地音乐增强与播放问题修复\n• 新增 App 内检查更新：启动自动检测，顶栏更新按钮与红点提醒\n• 发现新版可一键下载 APK 并自动拉起系统安装器（校验大小与 SHA-256）\n• 延续三皮肤 × 日夜模式玻璃界面与半透明歌词胶囊",
-  "url": "https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.5/MusicDL-Cloud-arm64-v1.1.11.5.apk",
-  "fallback_url": "https://temp.sh/qYrmO/music-dl_arm64-v8a.apk",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.5/MusicDL-Cloud-arm64-v1.1.11.5.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.5/MusicDL-Cloud-arm64-v1.1.11.5.apk",
   "size": 45221470,
   "sha256": "01f608b7a987ae67ace9f113caecfc13d0ea97a2109f79c7bf5b7b280f410704"
 }
