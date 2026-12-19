@@ -66,21 +66,19 @@ jobs:
           else:
               subprocess.run(['gh', 'release', 'create', tag, str(tmp), '--repo', repo, '--title', 'MusicDL 云音乐版 ' + version, '--notes', str(rel.get('notes', ''))], check=True)
           asset_url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
-          sources = rel.get('source_urls', [])
-          fallback = ''
-          if sources:
-              fallback = sources[0] if isinstance(sources[0], str) else sources[0].get('url', '')
+          primary_url = 'https://gh-proxy.com/' + asset_url
+          fallback_url = 'https://edgeone.gh-proxy.com/' + asset_url
           manifest = {
               'version': version,
               'published_at': str(rel.get('published_at', '')),
               'notes': str(rel.get('notes', '')),
-              'url': asset_url,
-              'fallback_url': fallback,
+              'url': primary_url,
+              'fallback_url': fallback_url,
               'size': want_size,
               'sha256': want_sha,
           }
           pathlib.Path('latest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-          print('wrote latest.json ->', asset_url)
+          print('wrote latest.json ->', primary_url)
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
