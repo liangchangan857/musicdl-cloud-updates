@@ -36,10 +36,19 @@ jobs:
           repo = os.environ['GITHUB_REPOSITORY']
           tmp = pathlib.Path('/tmp') / name
           ok = False
-          for url in rel.get('source_urls', []):
+          for src in rel.get('source_urls', []):
+              method = 'GET'
+              url = src
+              if isinstance(src, dict):
+                  url = src.get('url', '')
+                  method = str(src.get('method', 'GET')).upper()
               try:
-                  print('downloading', url[:120])
-                  subprocess.run(['curl', '-fL', '--retry', '3', '--retry-delay', '2', '--connect-timeout', '20', '--max-time', '900', '-A', 'Mozilla/5.0', '-o', str(tmp), url], check=True)
+                  print('downloading', method, url[:140])
+                  args = ['curl', '-fL', '--retry', '3', '--retry-delay', '2', '--connect-timeout', '20', '--max-time', '900', '-A', 'Mozilla/5.0']
+                  if method == 'POST':
+                      args += ['-X', 'POST']
+                  args += ['-o', str(tmp), url]
+                  subprocess.run(args, check=True)
                   digest = hashlib.sha256(tmp.read_bytes()).hexdigest()
                   size = tmp.stat().st_size
                   print('got', size, digest)
@@ -58,12 +67,15 @@ jobs:
               subprocess.run(['gh', 'release', 'create', tag, str(tmp), '--repo', repo, '--title', 'MusicDL 云音乐版 ' + version, '--notes', str(rel.get('notes', ''))], check=True)
           asset_url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
           sources = rel.get('source_urls', [])
+          fallback = ''
+          if sources:
+              fallback = sources[0] if isinstance(sources[0], str) else sources[0].get('url', '')
           manifest = {
               'version': version,
               'published_at': str(rel.get('published_at', '')),
               'notes': str(rel.get('notes', '')),
               'url': asset_url,
-              'fallback_url': sources[0] if sources else '',
+              'fallback_url': fallback,
               'size': want_size,
               'sha256': want_sha,
           }
@@ -74,5 +86,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add latest.json
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "chore: publish v${GITHUB_REF_NAME:-main} update manifest"
+          git commit -m "chore: publish update manifest for v${GITHUB_REF_NAME:-main}"
           git push origin HEAD:main
