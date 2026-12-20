@@ -1,12 +1,12 @@
 {
-  "version": "1.1.11.7",
-  "tag": "v1.1.11.7",
-  "published_at": "2026-12-20T13:07:19+08:00",
-  "notes": "• 修复小米手机状态栏纯白：Android 端强制 edge-to-edge 并以深色背景填充状态栏/导航栏，内容自动避让系统栏\n• 全屏播放页移动端歌词改为水平居中\n• 修复顶部队列按钮数量徽标（如 119）溢出屏幕的问题\n• 保留三皮肤 × 日夜模式与局域网自动更新",
-  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.7.apk",
+  "version": "1.1.11.8",
+  "tag": "v1.1.11.8",
+  "published_at": "2026-12-20T18:31:59+08:00",
+  "notes": "• 修复 v1.1.11.7 系统栏重复偏移导致页面顶部、底部白带加重的问题\n• 将 Android Gio Surface 清屏色改为深色，不再露出纯白底层\n• 移除重复的 Android 内容内边距，按 WebView 插件自身的系统栏偏移计算可用尺寸\n• 保留全屏歌词居中、队列徽标与局域网自动更新",
+  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.8.apk",
   "size": 45938270,
-  "sha256": "4cf69cbf06e7779acf86778e1a0ba6e95e6e2a8e6db62723067cf4a3c63204ee",
+  "sha256": "af648fe64464648163bc92c61b0d21e0fd7c6795d90528f1b40899d0bbf7178b",
   "source_urls": [
-    {"url": "https://aka.doubaocdn.com/s/S9BsX1k88t", "method": "GET"}
+    {"url": "https://aka.doubaocdn.com/s/sYyNPdwRYw", "method": "GET"}
   ]
 }
