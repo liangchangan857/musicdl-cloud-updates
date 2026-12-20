@@ -1,9 +1,9 @@
 {
-  "version": "1.1.11.12",
-  "published_at": "2026-12-20T21:05:00+08:00",
-  "notes": "• 全界面文字与背景对比度专项优化：下载管理、下载队列/历史、弹窗、表单、本地音乐等暗色/浅色文字更清晰\n• 手机端界面交互与动画改版：顶部 5 个分类 Tab 与滑动下划线、首页推荐卡片（每日推荐/心动模式/听点灵感）、侧边抽屉、底部导航、旋转唱片胶囊迷你播放器\n• 新增「心动模式」：跨音源随机漫游，自动混合不同平台歌曲随机播放并持续补歌，支持首页卡片/顶栏/底栏/全屏播放页入口\n• 移动端全屏播放页重排：大号居中歌词、底部曲目信息与心动/收藏/下载按钮、极简进度与播控\n",
-  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.12/MusicDL-Cloud-arm64-v1.1.11.12.apk",
-  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.12/MusicDL-Cloud-arm64-v1.1.11.12.apk",
+  "version": "1.1.11.13",
+  "published_at": "2026-12-20T21:58:00+08:00",
+  "notes": "• 修复手机端悬浮歌词被迷你播放器遮挡的问题：歌词玻璃胶囊自动上移到迷你播放器上方并保留间距\n• 歌词显示时 Toast 同步上移避让，不再挡住歌词或播放器\n",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.13/MusicDL-Cloud-arm64-v1.1.11.13.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.13/MusicDL-Cloud-arm64-v1.1.11.13.apk",
   "size": 45966942,
-  "sha256": "9be3f80e77769c764deae0cdac48eaddd234d4e0375f2ff7ebece2e2cae84484"
+  "sha256": "8e1ee9125a5124650d3083881aa7bbe2603ce15856f93976a9400cb5a3ea9644"
 }
