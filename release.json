@@ -1,13 +1,12 @@
 {
-  "version": "1.1.11.5",
-  "tag": "v1.1.11.5",
-  "published_at": "2026-12-19T19:35:00+08:00",
-  "notes": "• 合并原版 v1.1.11：本地音乐增强与播放问题修复\n• 新增 App 内检查更新：启动自动检测，顶栏更新按钮与红点提醒\n• 发现新版可一键下载 APK 并自动拉起系统安装器（校验大小与 SHA-256）\n• 延续三皮肤 × 日夜模式玻璃界面与半透明歌词胶囊",
-  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.5.apk",
-  "size": 45221470,
-  "sha256": "01f608b7a987ae67ace9f113caecfc13d0ea97a2109f79c7bf5b7b280f410704",
+  "version": "1.1.11.6",
+  "tag": "v1.1.11.6",
+  "published_at": "2026-12-20T12:05:00+08:00",
+  "notes": "• 新增网易云风格全屏听歌页：模糊封面、黑胶唱针、逐行歌词、进度与音量胶囊、播放队列\n• 新增局域网自动更新：同一 Wi-Fi 自动发现电脑并优先从电脑下载新版 APK，失败自动回退 GitHub\n• 修复小米手机上下系统栏纯白，统一深色系统栏与深色窗口背景\n• 保留三皮肤 × 日夜模式与半透明玻璃胶囊设计",
+  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.6.apk",
+  "size": 45938270,
+  "sha256": "0687651c1d6f0430055a8ec61826eee1d845f0813db9fffe8b0dbd21f134a5ce",
   "source_urls": [
-    {"url": "https://temp.sh/qYrmO/music-dl_arm64-v8a.apk", "method": "POST"},
-    {"url": "https://aka.doubaocdn.com/s/vganEGwnsx", "method": "GET"}
+    {"url": "https://aka.doubaocdn.com/s/bm3slq3dzA", "method": "GET"}
   ]
 }
