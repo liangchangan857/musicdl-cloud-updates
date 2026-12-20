@@ -1,9 +1,9 @@
 {
-  "version": "1.1.11.6",
-  "published_at": "2026-12-20T12:05:00+08:00",
-  "notes": "• 新增网易云风格全屏听歌页：模糊封面、黑胶唱针、逐行歌词、进度与音量胶囊、播放队列\n• 新增局域网自动更新：同一 Wi-Fi 自动发现电脑并优先从电脑下载新版 APK，失败自动回退 GitHub\n• 修复小米手机上下系统栏纯白，统一深色系统栏与深色窗口背景\n• 保留三皮肤 × 日夜模式与半透明玻璃胶囊设计",
-  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.6/MusicDL-Cloud-arm64-v1.1.11.6.apk",
-  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.6/MusicDL-Cloud-arm64-v1.1.11.6.apk",
+  "version": "1.1.11.7",
+  "published_at": "2026-12-20T13:07:19+08:00",
+  "notes": "• 修复小米手机状态栏纯白：Android 端强制 edge-to-edge 并以深色背景填充状态栏/导航栏，内容自动避让系统栏\n• 全屏播放页移动端歌词改为水平居中\n• 修复顶部队列按钮数量徽标（如 119）溢出屏幕的问题\n• 保留三皮肤 × 日夜模式与局域网自动更新",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.7/MusicDL-Cloud-arm64-v1.1.11.7.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.7/MusicDL-Cloud-arm64-v1.1.11.7.apk",
   "size": 45938270,
-  "sha256": "0687651c1d6f0430055a8ec61826eee1d845f0813db9fffe8b0dbd21f134a5ce"
+  "sha256": "4cf69cbf06e7779acf86778e1a0ba6e95e6e2a8e6db62723067cf4a3c63204ee"
 }
