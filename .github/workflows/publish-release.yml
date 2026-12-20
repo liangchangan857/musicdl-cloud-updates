@@ -65,6 +65,22 @@ jobs:
               subprocess.run(['gh', 'release', 'upload', tag, str(tmp), '--repo', repo, '--clobber'], check=True)
           else:
               subprocess.run(['gh', 'release', 'create', tag, str(tmp), '--repo', repo, '--title', 'MusicDL 云音乐版 ' + version, '--notes', str(rel.get('notes', ''))], check=True)
+
+          # 保留策略：只保留当前版本与上一版本，其余旧 Release 和 tag 全部清理。
+          releases = json.loads(subprocess.check_output(['gh', 'api', f'repos/{repo}/releases?per_page=100'], text=True))
+          others = [r for r in releases if r.get('tag_name') and r.get('tag_name') != tag]
+          others.sort(key=lambda r: r.get('published_at') or r.get('created_at') or '', reverse=True)
+          keep_tags = {tag}
+          if others:
+              keep_tags.add(others[0]['tag_name'])
+          for old in releases:
+              old_tag = old.get('tag_name') or ''
+              if not old_tag or old_tag in keep_tags:
+                  continue
+              print('removing old release', old_tag)
+              subprocess.run(['gh', 'release', 'delete', old_tag, '--repo', repo, '--cleanup-tag', '-y'], check=False)
+          print('kept releases:', sorted(keep_tags))
+
           asset_url = f"https://github.com/{repo}/releases/download/{tag}/{name}"
           primary_url = 'https://gh-proxy.com/' + asset_url
           fallback_url = 'https://edgeone.gh-proxy.com/' + asset_url
