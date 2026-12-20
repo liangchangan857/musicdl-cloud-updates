@@ -1,9 +1,9 @@
 {
-  "version": "1.1.11.9",
-  "published_at": "2026-12-20T18:48:30+08:00",
-  "notes": "• 彻底修复小米/Android 15 系统栏区域露出白带或暗带的问题：WebView 现在全屏铺满整个窗口\n• 页面背景渐变延伸到状态栏和手势栏下方，内容通过安全区变量自动避开系统栏\n• 全屏播放页的顶部按钮、播放控制条和队列面板都按系统栏高度自适应\n• 保留歌词居中、队列徽标自适应和局域网自动更新",
-  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.9/MusicDL-Cloud-arm64-v1.1.11.9.apk",
-  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.9/MusicDL-Cloud-arm64-v1.1.11.9.apk",
+  "version": "1.1.11.10",
+  "published_at": "2026-12-20T19:24:00+08:00",
+  "notes": "• 修复系统设置等弹窗被状态栏、手势栏和迷你播放器遮挡的问题，右上角关闭按钮热区加大\n• 新增返回键分层关闭：安卓返回键、Esc 与鼠标侧键会先关闭当前弹窗或全屏播放页，不再出现退不出设置界面的情况\n• 弹窗统一适配安全区，底部保存按钮不再被遮挡",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.10/MusicDL-Cloud-arm64-v1.1.11.10.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.10/MusicDL-Cloud-arm64-v1.1.11.10.apk",
   "size": 45938270,
-  "sha256": "e521ae26be0fe25ac0ce6d877e8411a81ea63393b80a4ed849c61f1ff032316f"
+  "sha256": "c4a4adebddd96d4fb1125f69bd2515e412c1fdc9497742f6062c8c218679d53a"
 }
