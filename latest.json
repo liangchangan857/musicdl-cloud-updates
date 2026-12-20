@@ -1,9 +1,9 @@
 {
-  "version": "1.1.11.13",
-  "published_at": "2026-12-20T21:58:00+08:00",
-  "notes": "• 修复手机端悬浮歌词被迷你播放器遮挡的问题：歌词玻璃胶囊自动上移到迷你播放器上方并保留间距\n• 歌词显示时 Toast 同步上移避让，不再挡住歌词或播放器\n",
-  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.13/MusicDL-Cloud-arm64-v1.1.11.13.apk",
-  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.13/MusicDL-Cloud-arm64-v1.1.11.13.apk",
-  "size": 45966942,
-  "sha256": "8e1ee9125a5124650d3083881aa7bbe2603ce15856f93976a9400cb5a3ea9644"
+  "version": "1.1.11.14",
+  "published_at": "2026-12-20T22:14:00+08:00",
+  "notes": "• 迷你胶囊播放器支持左右滑动切歌：左滑下一首，右滑上一首\n• 滑动带跟手阻尼反馈与切歌过渡动效，纵向滑动不误触，播放/暂停与全屏点击不受影响\n",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.14/MusicDL-Cloud-arm64-v1.1.11.14.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.14/MusicDL-Cloud-arm64-v1.1.11.14.apk",
+  "size": 45971038,
+  "sha256": "1d58d273676ebcdfa9ccb60e5bbe9fd4831ea8422b971644107dc621d3f34399"
 }
