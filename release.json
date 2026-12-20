@@ -1,12 +1,12 @@
 {
-  "version": "1.1.11.8",
-  "tag": "v1.1.11.8",
-  "published_at": "2026-12-20T18:31:59+08:00",
-  "notes": "• 修复 v1.1.11.7 系统栏重复偏移导致页面顶部、底部白带加重的问题\n• 将 Android Gio Surface 清屏色改为深色，不再露出纯白底层\n• 移除重复的 Android 内容内边距，按 WebView 插件自身的系统栏偏移计算可用尺寸\n• 保留全屏歌词居中、队列徽标与局域网自动更新",
-  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.8.apk",
+  "version": "1.1.11.9",
+  "tag": "v1.1.11.9",
+  "published_at": "2026-12-20T18:48:30+08:00",
+  "notes": "• 彻底修复小米/Android 15 系统栏区域露出白带或暗带的问题：WebView 现在全屏铺满整个窗口\n• 页面背景渐变延伸到状态栏和手势栏下方，内容通过安全区变量自动避开系统栏\n• 全屏播放页的顶部按钮、播放控制条和队列面板都按系统栏高度自适应\n• 保留歌词居中、队列徽标自适应和局域网自动更新",
+  "asset_name": "MusicDL-Cloud-arm64-v1.1.11.9.apk",
   "size": 45938270,
-  "sha256": "af648fe64464648163bc92c61b0d21e0fd7c6795d90528f1b40899d0bbf7178b",
+  "sha256": "e521ae26be0fe25ac0ce6d877e8411a81ea63393b80a4ed849c61f1ff032316f",
   "source_urls": [
-    {"url": "https://aka.doubaocdn.com/s/sYyNPdwRYw", "method": "GET"}
+    {"url": "https://aka.doubaocdn.com/s/Oz5vWpuL3E", "method": "GET"}
   ]
 }
