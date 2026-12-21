@@ -1,9 +1,9 @@
 {
-  "version": "1.1.11.14",
-  "published_at": "2026-12-20T22:14:00+08:00",
-  "notes": "• 迷你胶囊播放器支持左右滑动切歌：左滑下一首，右滑上一首\n• 滑动带跟手阻尼反馈与切歌过渡动效，纵向滑动不误触，播放/暂停与全屏点击不受影响\n",
-  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.14/MusicDL-Cloud-arm64-v1.1.11.14.apk",
-  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.14/MusicDL-Cloud-arm64-v1.1.11.14.apk",
-  "size": 45971038,
-  "sha256": "1d58d273676ebcdfa9ccb60e5bbe9fd4831ea8422b971644107dc621d3f34399"
+  "version": "1.1.11.15",
+  "published_at": "2026-12-21T19:55:12+08:00",
+  "notes": "• 修复手机端弹出输入法时搜索界面被遮挡、底部导航悬空与整页偏移\n• 输入法弹出时自动隐藏底部导航、迷你播放器与悬浮歌词，WebView 收缩到键盘上方\n",
+  "url": "https://gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.15/MusicDL-Cloud-arm64-v1.1.11.15.apk",
+  "fallback_url": "https://edgeone.gh-proxy.com/https://github.com/liangchangan857/musicdl-cloud-updates/releases/download/v1.1.11.15/MusicDL-Cloud-arm64-v1.1.11.15.apk",
+  "size": 45975134,
+  "sha256": "dee047acca0c08311b825b6ee8bac153b7ec2c13fa27cc7d099bcba6b9b0e1a4"
 }
